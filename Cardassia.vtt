@@ -1,0 +1,216 @@
+WEBVTT
+
+00:00.620 --> 00:01.864
+Bob has a question.
+
+00:01.864 --> 00:04.351
+Only Alice can ask her personal agent.
+
+00:04.351 --> 00:06.379
+She copies the answer to Carol.
+
+00:06.379 --> 00:08.670
+Every follow-up goes through Alice.
+
+00:09.040 --> 00:11.388
+Now give the team a shared project.
+
+00:11.388 --> 00:13.400
+Bob checks the result himself.
+
+00:13.400 --> 00:16.552
+Carol can test it, even
+while Alice is offline.
+
+00:17.525 --> 00:20.875
+Alice and Bob search for
+signals in one Slack channel.
+
+00:20.875 --> 00:23.295
+Alice and Carol study noise in another.
+
+00:23.665 --> 00:26.139
+Follow the two paths through OpenClaw.
+
+00:26.139 --> 00:29.459
+Each project agent has its
+own workspace and tools.
+
+00:30.442 --> 00:32.993
+Linux controls file access on Cardassia.
+
+00:32.993 --> 00:36.500
+Everyone in the lab can read
+shared results right away.
+
+00:36.870 --> 00:38.766
+Alice keeps her drafts private.
+
+00:38.766 --> 00:40.846
+The signal team shares a notebook.
+
+00:40.846 --> 00:43.599
+Only the noise team sees
+the control samples.
+
+00:44.567 --> 00:46.325
+Here’s what’s running today.
+
+00:46.325 --> 00:50.344
+In Slack, Alice asks either
+Cardassia or Rift to check her jobs.
+
+00:50.714 --> 00:54.333
+A broker matches her Slack
+identity to her Linux account.
+
+00:54.333 --> 00:59.033
+She sees her own batch jobs and head
+node processes in a private terminal.
+
+01:00.025 --> 01:03.420
+Watch OpenClaw investigate
+a held job in our demo.
+
+01:03.420 --> 01:09.056
+The agent lists the jobs, then asks
+the diagnostic tool about the one that stopped.
+
+01:09.426 --> 01:12.084
+Code thirteen means
+an input transfer failed.
+
+01:12.084 --> 01:15.096
+Check whether the files you
+submitted are readable.
+
+01:16.067 --> 01:19.283
+What if that diagnostic
+tries to create a directory?
+
+01:19.283 --> 01:23.057
+We tested the same operation
+with the same user and software.
+
+01:23.427 --> 01:25.008
+Docker allowed the write.
+
+01:25.008 --> 01:26.779
+NVIDIA OpenShell blocked it.
+
+01:26.779 --> 01:29.499
+The agent could still explain the held job.
+
+01:30.483 --> 01:32.809
+Now Bob asks the signal agent directly.
+
+01:32.809 --> 01:37.161
+What do we gain by lowering the threshold
+from eight to seven and a half?
+
+01:37.531 --> 01:40.987
+The agent finds one more
+signal, at seven point eight.
+
+01:40.987 --> 01:44.188
+Bob asks, how many more
+false alarms would we get?
+
+01:45.150 --> 01:48.953
+Carol can see the same recovery
+counts from the noise channel.
+
+01:48.953 --> 01:51.958
+Her agent also has access
+to the control samples.
+
+01:52.328 --> 01:56.079
+In OpenClaw multiplayer, Carol
+opens the project notebook.
+
+01:56.079 --> 02:00.606
+The agent suggests testing both
+thresholds on the same twenty samples.
+
+02:01.567 --> 02:03.981
+At eight, just one noise sample passes.
+
+02:03.981 --> 02:05.899
+At seven and a half, four pass.
+
+02:06.269 --> 02:08.372
+Bob can read the published counts.
+
+02:08.372 --> 02:11.155
+Three more false alarms
+for one extra signal.
+
+02:11.155 --> 02:12.206
+Is that worth it?
+
+02:13.192 --> 02:15.308
+Carol asks for a follow-up plan.
+
+02:15.308 --> 02:20.401
+The agent proposes a thousand fresh noise
+samples, scored at both thresholds.
+
+02:20.771 --> 02:23.653
+The group agrees to keep
+the scoring method fixed
+
+02:23.653 --> 02:27.946
+and report the false alarm fraction
+for each threshold, with uncertainty.
+
+02:28.942 --> 02:30.349
+Where should they run it?
+
+02:30.349 --> 02:33.669
+The lab keeps an internal guide
+to its computing resources.
+
+02:34.039 --> 02:38.071
+The team can check which scheduler
+to use and whether a job will fit.
+
+02:38.071 --> 02:40.993
+Nobody has to track down
+the person who set it up.
+
+02:41.983 --> 02:43.585
+Reading results is easy.
+
+02:43.585 --> 02:46.854
+Starting work requires
+authority to act as Alice.
+
+02:46.854 --> 02:50.057
+Today, she takes the plan
+to her own agent team,
+
+02:50.057 --> 02:52.659
+which connects directly to the cluster.
+
+02:53.029 --> 02:57.647
+A future version could let Alice authorize
+a specific submission through chat.
+
+02:57.647 --> 03:00.193
+Her credentials stay out of the shared bot.
+
+03:01.192 --> 03:04.973
+At the next meeting, Alice, Bob
+and Carol have the same evidence.
+
+03:04.973 --> 03:07.766
+They can decide together
+which threshold to use.
+
+03:08.136 --> 03:10.869
+The students spend their time
+judging the science,
+
+03:10.869 --> 03:13.329
+instead of passing
+messages between machines.

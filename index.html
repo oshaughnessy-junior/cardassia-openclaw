@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alice is offline. Can her lab still test a discovery? | Cardassia</title>
+<meta name="description" content="Two research groups use OpenClaw and NVIDIA OpenShell to test a detection threshold and share findings across project boundaries. Watch the 90-second experiment.">
+<meta property="og:image" content="https://oshaughnessy-junior.github.io/cardassia-openclaw/watch.jpg">
+<meta name="theme-color" content="#071a24">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071a24;color:#edf4ed;font:18px/1.55 system-ui,sans-serif;--mint:#78f2d3;--dim:#bed2dc;--rule:#305362;--violet:#d3b8ff}
+main,header,footer{width:min(1140px,90vw);margin:auto}header,nav,.controls{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}header{justify-content:space-between;padding:1.2rem 0;border-bottom:1px solid var(--rule)}.brand{font:2rem Georgia,serif}.brand span{color:var(--mint)}
+nav{font-size:.94rem}a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:.25em}a:hover{color:white}
+section{border-bottom:1px solid var(--rule);padding:clamp(2rem,5vw,4rem) 0;scroll-margin-top:.5rem}
+.hero,.two,.pair{display:grid;grid-template-columns:1fr 1.25fr;gap:4%;align-items:center}.pair{grid-template-columns:1fr 1fr;align-items:start}.two{align-items:start}
+h1,h2,h3{font:normal clamp(2.6rem,4.6vw,4.5rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.9rem 0 1.2rem}h2{font-size:clamp(2.1rem,3.3vw,3.4rem)}h3{font-size:1.96rem}p{color:var(--dim);max-width:66ch;margin:.8em 0 1.2em}
+em{color:var(--mint);font-style:normal}small,.k{font: .83rem/1.5 ui-monospace,monospace;color:var(--dim)}.k{color:var(--mint);letter-spacing:.09em;text-transform:uppercase}
+video{aspect-ratio:16/9;width:100%;background:#03131b;display:block;border-radius:12px;border:1px solid var(--rule)}
+figure{margin:0;min-width:0}figcaption{font-size:.94rem;margin:.8rem 0;color:var(--dim)}
+pre{padding:1.4rem;background:#03131b;overflow:auto;color:var(--mint);font:clamp(.82rem,1.5vw,1.05rem)/1.8 ui-monospace,monospace;border-left:3px solid var(--mint)}
+.panel{background:#0e2b37;padding:clamp(1rem,3vw,2rem);border-radius:14px}.controls{gap:.65rem}button,.button{font:inherit;background:none;padding:.48em 1.1em;border:1px solid var(--mint);border-radius:40px;color:var(--mint);text-decoration:none;cursor:pointer;display:inline-block}button[aria-pressed=true],.button:hover{background:var(--mint);color:#071a24}
+.bar{margin:.75rem 0 1.2rem;display:flex;gap:4px}.bar i{width:100%;height:20px;border:1px solid #7895a0;border-radius:3px}.bar i.on{background:var(--mint);border-color:var(--mint)}#noise i.on{background:var(--violet);border-color:var(--violet)}
+output{display:block;margin-top:1rem}strong{color:white}.violet{color:var(--violet)}.orange{color:#ffb386}footer{padding:2rem 0;font-size:.95rem}footer p{max-width:95ch}
+@media(max-width:850px){.hero,.two,.pair{grid-template-columns:1fr;gap:1.3rem}nav{gap:1rem}header{gap:.6rem}body{font-size:17px}h1{font-size:clamp(2.55rem,8vw,4rem)}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span>◎</span> Cardassia</div><nav><a href="#experiment">Experiment</a><a href="#policy">Evidence</a><a href="#walkthrough">Films</a><a href="#replay">Reproduce</a></nav></header>
+<main>
+<section class="hero" id="demo">
+<div><div class="k">OpenClaw × NVIDIA OpenShell</div>
+<h1>Alice is offline.<br><em>Can her lab still test a discovery?</em></h1>
+<p>Bob has found a faint signal. Carol has the controls that could change his mind. With an agent in each project room, they can compare results without waiting for Alice to relay their questions.</p>
+<a class="button" href="Cardassia-demo.zip" download>Download the kit · 32 MiB</a></div>
+<figure><video aria-label="90-second Cardassia experiment" controls playsinline preload="metadata" poster="watch.jpg" src="Cardassia-90.mp4"><track kind="captions" src="Cardassia-90.vtt" srclang="en" label="English"></video>
+<figcaption>01:30 · Recorded on Cardassia with synthetic inputs and fictional rooms. <a href="Cardassia-90.mp4">Open film</a> · <a href="Cardassia-90.srt">Captions</a></figcaption></figure>
+</section>
+<section class="two" id="experiment"><div><div class="k">01 / Change one assumption</div>
+<h2>What does an extra detection cost?</h2>
+<p>Bob’s agent recovers the signal at 7.8 when the threshold falls from 8 to 7.5. Carol’s agent checks the same twenty noise samples at both settings.</p>
+<p><strong>One extra recovery costs three more false alarms.</strong> The lab can decide how much noise is acceptable before testing 1,000 fresh samples.</p></div>
+<div class="panel"><div class="controls" role="group" aria-label="Minimum detection score">Score ≥ <button type="button" aria-pressed="false">8.0</button> <button type="button" aria-pressed="true">7.5</button></div>
+<output aria-live="polite"><strong id="s">5 of 6 signals recovered</strong><span class="bar" id="signals" aria-hidden="true"></span>
+<strong id="n" class="violet">4 of 20 false alarms</strong><span class="bar" id="noise" aria-hidden="true"></span></output>
+<small>Each block represents one trial. The two settings use the same synthetic scores.</small></div>
+</section>
+<section class="two" id="policy"><div><div class="k">02 / Follow the permission check</div><h2>Same file. Same user. Different result.</h2>
+<p>Two OpenClaw Gateways each expose a single study tool. A local model selects a measurement or a published result. Each worker can read one project’s data under its own OpenShell policy.</p>
+<p>The operator ran the same file probe with the same Docker image and Linux user. Both datasets were present. The allowed calculation still worked after the denied read.</p></div>
+<div><pre aria-label="Selected lines from the operator test">Ordinary Docker
+READ noise ALLOWED uid=1000
+
+OpenShell | signals
+READ signals ALLOWED uid=1000
+<span class="orange">READ noise DENIED EACCES uid=1000 exit=23
+WRITE DENIED EACCES uid=1000 exit=23</span>
+
+OpenShell | noise
+READ noise ALLOWED uid=1000</pre>
+<a href="boundary/evidence.txt">Complete recorded run</a> · <a href="boundary/signals.yaml">Signals policy</a> · <a href="boundary/noise.yaml">Noise policy</a></div>
+</section>
+<section><div class="k">03 / Share the conclusion</div><h2>Who can see the comparison?</h2>
+<div class="pair"><p>The host checks the computed counts against a reviewed example before sharing them. Bob can read the table without access to Carol’s samples. Withdrawing Bob’s test membership blocks his next request at the room router. Carol retains access.</p>
+<p>One trusted operator manages both demo Gateways. The separate Slack pilot supports read-only job checks under the student’s Linux identity. Shared agents help plan the next study. Students retain launch authority through their own authenticated teams.</p></div></section>
+<section id="walkthrough"><div class="k">04 / Inside the lab</div><div class="pair">
+<figure><h3>Full walkthrough</h3><video aria-label="Full Cardassia walkthrough" controls playsinline preload="none" poster="Project-map.png" src="Cardassia.mp4"><track kind="captions" src="Cardassia.vtt" srclang="en" label="English"></video><figcaption>03:15 · <a href="Cardassia.mp4">Open walkthrough</a> · <a href="Cardassia.srt">Captions</a></figcaption></figure>
+<figure id="queue"><h3>Which job needs attention?</h3><video aria-label="Edited terminal recording of QueueCheck" controls playsinline preload="none" poster="queue.jpg" src="QueueCheck.mp4"></video><figcaption>01:02 · <a href="QueueCheck.mp4">Open terminal replay</a> · <a href="queuecheck-demo.zip">QueueCheck source and transcript</a></figcaption></figure>
+</div></section>
+<section id="replay" class="two"><div><div class="k">05 / Verify the result</div><h2>Try it without a cluster.</h2>
+<p>Extract the <a href="Cardassia-demo.zip">demo kit</a> and run these commands with Node.js 24. The offline check recounts the samples and validates the recorded evidence. To repeat the actual enforcement test, follow the Linux setup in the repository.</p></div>
+<div><pre>node boundary/replay.mjs
+node --test boundary/test.mjs</pre>
+<a href="https://github.com/oshaughnessy-junior/cardassia-openclaw">Source</a> · <a href="https://github.com/oshaughnessy-junior/cardassia-openclaw/tree/main/boundary">Linux setup</a> · <a href="Signal-recovery.ipynb" download>Notebook</a> · <a href="SHA256SUMS">Checksums</a></div></section>
+</main>
+<footer><div class="k">Workshop Wonders · North Pole Security</div><p>Built for the <a href="https://dev.to/challenges/openclaw-2026-12-16">OpenClaw Challenge, Round 2</a> on existing lab infrastructure. Recorded with OpenClaw 2026.12.11, NVIDIA OpenShell 0.1.12, Docker, Node.js and local Gemma 4 via Ollama. Codex assisted with development and production. The films use Canvas animation, Kokoro narration and a synthesized score.</p></footer>
+<script>
+const scores={"thresholds": [8, 7.5], "signals": [4.5, 7.8, 8.0, 9.4, 11.0, 12.0], "noise": [3.2, 5.6, 6.4, 4.5, 7.5, 4.7, 5.5, 6.3, 5.8, 7.8, 3.9, 5.4, 4.2, 6.6, 8.3, 4.1, 7.6, 5.7, 6.9, 7.3]};
+const buttons=document.querySelectorAll('button');
+function render(threshold){
+ for(const button of buttons)button.setAttribute('aria-pressed',String(Number(button.textContent)===threshold));
+ for(const name of ['signals','noise']){
+ const values=scores[name], hits=values.filter(v=>v>=threshold).length, bar=document.getElementById(name);
+ document.getElementById(name[0]).textContent=hits+' of '+values.length+(name==='signals'?' signals recovered':' false alarms');
+ bar.replaceChildren(...values.map(v=>{const block=document.createElement('i');if(v>=threshold)block.className='on';return block}))
+ }}
+for(const button of buttons)button.onclick=()=>render(Number(button.textContent));
+render(7.5);
+</script>
+</body></html>

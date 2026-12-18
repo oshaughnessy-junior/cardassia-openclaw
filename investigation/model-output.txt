@@ -1,0 +1,17 @@
+OpenClaw SDK trial on Cardassia, December 18, 2026
+Local Gemma 4, fictional project events, independent conversations.
+The signal question was rerun with an explicit request for the measured score
+after the initial summary gave only the old and new counts.
+
+Bob signals Which extra signal do we recover at 7.5 instead of 8? → investigate {"action":"signal_gain"}
+Evidence {"synthetic":true,"counts":[{"threshold":8,"passes":4,"trials":6},{"threshold":7.5,"passes":5,"trials":6}],"additional":[7.8],"next":"Compare false alarms on the same noise samples at both thresholds in the noise project."}
+Gemma The additional signal recovered is 7.8. The old count at a threshold of 8 was 4 passes, and the new count at a threshold of 7.5 is 5 passes.
+Carol noise Compare the false alarms in our paired noise controls at 8 and 7.5. → investigate {"action":"paired_false_alarms"}
+Evidence {"synthetic":true,"kind":"Noise-only samples","paired":true,"counts":[{"threshold":8,"passes":1,"trials":20},{"threshold":7.5,"passes":4,"trials":20}],"extraFalseAlarms":3,"interpretation":"A small example. Decide on a false alarm budget before choosing a rule."}
+Gemma The paired false alarm count at a threshold of 8 was 1 pass out of 20 trials. At a threshold of 7.5, there were 4 passes out of 20 trials.
+Carol noise Propose a follow-up study of false alarm fractions. → investigate {"action":"followup_plan"}
+Evidence {"synthetic":true,"status":"Proposal only","sample":"1,000 fresh independent noise samples","method":"Use one fixed scoring method. Test both thresholds on each sample.","thresholds":[8,7.5],"report":"Give counts, fractions and 95% Wilson intervals. Keep the comparison paired.","handoff":"Review with the student. Only their separately authenticated team can initiate a student run."}
+Gemma The proposed follow-up study should use 1,000 fresh independent noise samples. The plan suggests using one fixed scoring method and testing both thresholds on each sample, reporting counts, fractions, and 95% Wilson intervals while keeping the comparison paired.
+Bob signals Which scheduler does the lab guide recommend and how can I check whether a job will fit? → investigate {"action":"lab_guide"}
+Evidence {"synthetic":true,"scheduler":"HTCondor","sizing":"Compare requested CPU and memory with the advertised slot limits.","results":"Read the group summary or open the project notebook.","workspace":"Signal recovery notebook","submission":"Only the student’s own authenticated team starts student jobs."}
+Gemma The lab guide recommends HTCondor as the scheduler. To check if a job will fit, you should compare the requested CPU and memory with the advertised slot limits.

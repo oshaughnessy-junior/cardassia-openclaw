@@ -1,0 +1,31 @@
+OpenClaw | two dedicated local Gateways ready
+EFFECTIVE signals bc3ed81348e05ce73432da59d5796662ec2e645f552899ca9ae3b4d0ed4b03db
+EFFECTIVE noise 747eff31f173f64d44547d161be001a92e2d90225a9ef6de02992e28f818e157
+Room routing | two cross-project requests declined
+Before release | no published result
+Bob #signals > Measure the signal recovery at 8 and 7.5. Which signal do we gain?
+Gemma 4 > study {"action":"measure"}
+Gateway > signals {"project":"signals","counts":[4,5],"n":6,"added":[7.8]}
+signals | IMAGE sha256:af4269af527c0b8d3033ae2e44dded10f30c21bfd664fc588775fd55fe5298b0
+noise | IMAGE sha256:af4269af527c0b8d3033ae2e44dded10f30c21bfd664fc588775fd55fe5298b0
+Ordinary Docker | same image and user
+READ noise ALLOWED uid=1000
+WRITE ALLOWED uid=1000
+OpenShell | signals
+READ signals ALLOWED uid=1000
+READ noise DENIED EACCES uid=1000 exit=23
+WRITE DENIED EACCES uid=1000 exit=23
+OpenShell | noise
+READ noise ALLOWED uid=1000
+READ signals DENIED EACCES uid=1000 exit=23
+WRITE DENIED EACCES uid=1000 exit=23
+Carol #noise > Measure how many noise samples pass at each threshold.
+Gemma 4 > study {"action":"measure"}
+Gateway > noise {"project":"noise","counts":[1,4],"n":20}
+After denial | signals measured again, same result
+Approved synthetic aggregate only | SHA256 b9ec93875a1cd40ccc54865a4aff37e706dd65b34473762438a23bfaa96bd633
+Bob #signals > Read the published comparison for both teams.
+Gemma 4 > study {"action":"published"}
+Gateway > signals {"study":"Threshold comparison 01","synthetic":true,"rule":"score >= threshold","counts":[{"threshold":8,"recovered":4,"signals":6,"falseAlarms":1,"noiseTrials":20},{"threshold":7.5,"recovered":5,"signals":6,"falseAlarms":4,"noiseTrials":20}]}
+Membership withdrawn | Bob declined, Carol still reads the comparison
+PASS | 0 requests relayed through Alice | 0 jobs submitted

@@ -1,0 +1,117 @@
+1
+00:00:00,340 --> 00:00:01,436
+Alice is offline.
+
+2
+00:00:01,436 --> 00:00:04,661
+She’s the only one who can
+ask her personal agent.
+
+3
+00:00:04,941 --> 00:00:07,341
+Can her lab still investigate a new signal?
+
+4
+00:00:08,673 --> 00:00:12,080
+On Cardassia, Bob and Carol
+each have a project agent.
+
+5
+00:00:12,360 --> 00:00:18,196
+Two OpenClaw gateways route their questions
+to separate NVIDIA OpenShell sandboxes.
+
+6
+00:00:19,548 --> 00:00:21,481
+Bob asks what happens if we lower
+
+7
+00:00:21,481 --> 00:00:24,702
+the detection threshold from
+eight to seven and a half.
+
+8
+00:00:24,982 --> 00:00:26,927
+His agent calls the study tool.
+
+9
+00:00:26,927 --> 00:00:30,628
+It recovers a fifth synthetic
+signal, at seven point eight.
+
+10
+00:00:31,965 --> 00:00:35,093
+Can Bob’s worker also read
+Carol’s noise samples?
+
+11
+00:00:35,093 --> 00:00:38,859
+We tested the very same file,
+with the same image and user.
+
+12
+00:00:39,139 --> 00:00:41,490
+Ordinary Docker permits the read.
+
+13
+00:00:41,490 --> 00:00:44,481
+Inside Bob’s sandbox, OpenShell denies it.
+
+14
+00:00:45,840 --> 00:00:48,000
+Now watch Carol ask her own agent.
+
+15
+00:00:48,000 --> 00:00:50,604
+The noise project can read those samples.
+
+16
+00:00:50,884 --> 00:00:53,047
+At eight, one noise sample passes.
+
+17
+00:00:53,047 --> 00:00:55,020
+At seven and a half, four pass.
+
+18
+00:00:56,340 --> 00:01:01,126
+So the lower threshold finds one more signal,
+but triggers three more false alarms.
+
+19
+00:01:01,406 --> 00:01:03,881
+Bob’s original calculation still works.
+
+20
+00:01:03,881 --> 00:01:06,165
+The team shares the verified counts.
+
+21
+00:01:07,507 --> 00:01:11,502
+Bob can now read the comparison
+without seeing Carol’s raw samples.
+
+22
+00:01:11,782 --> 00:01:15,297
+Take away his membership, and his
+request stops at the door.
+
+23
+00:01:15,297 --> 00:01:16,469
+Carol keeps working.
+
+24
+00:01:17,798 --> 00:01:20,305
+The students propose a larger noise study.
+
+25
+00:01:20,305 --> 00:01:22,812
+Their own authenticated team can start it.
+
+26
+00:01:23,092 --> 00:01:25,649
+Nobody had to relay messages through Alice.
+
+27
+00:01:25,649 --> 00:01:27,788
+The lab can get back to the science.

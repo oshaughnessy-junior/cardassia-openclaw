@@ -1,0 +1,9 @@
+{
+  "study": "Threshold comparison 01",
+  "synthetic": true,
+  "rule": "score >= threshold",
+  "counts": [
+    {"threshold":8,"recovered":4,"signals":6,"falseAlarms":1,"noiseTrials":20},
+    {"threshold":7.5,"recovered":5,"signals":6,"falseAlarms":4,"noiseTrials":20}
+  ]
+}
